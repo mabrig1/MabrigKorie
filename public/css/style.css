@@ -405,3 +405,24 @@ footer a{color:var(--accent-soft);}
 .academy-audience{font-size:.76rem;color:var(--accent-soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:10px 0;margin:4px 0 14px;}
 .academy-next{margin-top:auto;}
 @media(max-width:620px){.academy-flow{align-items:stretch;flex-direction:column}.academy-flow b{text-align:center;transform:rotate(90deg)}}
+
+/* AFRIHERB-SWARM — responsive, scoped research showcase */
+#latest-research-demo .afriherb-showcase{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:clamp(20px,4vw,44px);padding:clamp(20px,4vw,40px);border:1px solid #347b70;border-radius:18px;background:linear-gradient(125deg,#0b2028,#102d35 55%,#12372e);color:#f2faf8;box-shadow:0 12px 36px #062a2926}
+#latest-research-demo .afriherb-showcase h3{color:#f2faf8;margin:16px 0 10px}
+#latest-research-demo .afriherb-showcase p{color:#c7e1dc}
+#latest-research-demo .project-badge{background:#234f47;color:#b9f8c5;white-space:normal}
+#latest-research-demo .afriherb-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0}
+#latest-research-demo .afriherb-metrics div{border:1px solid #42756c;border-radius:10px;padding:14px;background:#102b2c}
+#latest-research-demo .afriherb-metrics strong{display:block;font-size:clamp(25px,4vw,38px);color:#a5ef9d;line-height:1.1;font-variant-numeric:tabular-nums}
+#latest-research-demo .afriherb-metrics span{display:block;font-size:13px;color:#d9eee7;margin-top:7px}
+#latest-research-demo .afriherb-note{font-size:13px;line-height:1.6;color:#d4e8e1}
+#latest-research-demo .afriherb-visual{min-width:0;background:#0a2327;border:1px solid #38645e;border-radius:14px;padding:20px}
+#latest-research-demo .afriherb-visual svg{width:100%;height:auto;display:block}
+#latest-research-demo .btn-row{justify-content:flex-start;flex-wrap:wrap;gap:10px;margin:18px 0}
+#latest-research-demo .btn{white-space:normal;text-align:center}
+#latest-research-demo .btn-primary{background:#a5ef9d;color:#102b2c;border-color:#a5ef9d}
+#latest-research-demo .btn-ghost{color:#e2f5ef;border-color:#77a99d}
+#latest-research-demo .afriherb-visual .link{display:block;color:#b6f5b7;margin-top:14px}
+#latest-research-demo a:focus-visible{outline:3px solid #f6d88a;outline-offset:4px}
+@media(max-width:760px){#latest-research-demo .afriherb-showcase{grid-template-columns:1fr}#latest-research-demo .afriherb-metrics div{padding:11px}}
+@media(max-width:360px){#latest-research-demo .afriherb-metrics{grid-template-columns:1fr}}
