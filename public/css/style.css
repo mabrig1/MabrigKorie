@@ -426,3 +426,5 @@ footer a{color:var(--accent-soft);}
 #latest-research-demo a:focus-visible{outline:3px solid #f6d88a;outline-offset:4px}
 @media(max-width:760px){#latest-research-demo .afriherb-showcase{grid-template-columns:1fr}#latest-research-demo .afriherb-metrics div{padding:11px}}
 @media(max-width:360px){#latest-research-demo .afriherb-metrics{grid-template-columns:1fr}}
+
+#latest-research-demo .afriherb-showcase{opacity:1;transform:none}
