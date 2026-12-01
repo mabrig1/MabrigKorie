@@ -2,6 +2,7 @@ const express = require('express');
 const Work = require('../models/Work');
 const SocialLink = require('../models/SocialLink');
 const LATEST_APPS = require('../data/latest-apps');
+const CYBER_PRODUCTS = require('../data/cybersecurity-products');
 const { repairPublicWorkLink } = require('../services/publicLinkFixes');
 const router = express.Router();
 
@@ -211,6 +212,8 @@ router.get('/academy', async (req, res) => {
   res.render('academy', { siteName:SITE_NAME, siteUrl:SITE_URL(), meta:{ title:'MABRIG Tech+ Academy — Learn. Build. Research. Fund. Earn.', description:'MABRIG Tech+ Academy connects digital skills, full-stack and AI development, FINTIGEN technology education, research, grants, funding and secure development into practical learning pathways.', url:`${SITE_URL()}/academy`, keywords:'MABRIG Tech+ Academy, Nigeria digital skills, UNN digital training, AI training, full stack development, FINTIGEN, AfriGrant Pipeline, BuildRx' }, schools:ACADEMY_SCHOOLS, socialLinks });
 });
 
+router.get('/cybersecurity', (req,res) => res.render('cybersecurity',{siteName:SITE_NAME,siteUrl:SITE_URL(),meta:{title:'MABRIG Cybersecurity Ecosystem',description:'Explore cybersecurity training, security engineering and digital safety products.',url:SITE_URL()+'/cybersecurity'},products:CYBER_PRODUCTS}));
+
 router.get('/devshield', (req, res) => {
   res.render('devshield', {
     siteName: SITE_NAME,
@@ -285,6 +288,7 @@ router.get('/sitemap.xml', async (req, res) => {
     `${SITE_URL()}/`,
     ...Object.keys(CATEGORY_PAGES).map((slug) => `${SITE_URL()}/${slug}`),
     `${SITE_URL()}/devshield`,
+    `${SITE_URL()}/cybersecurity`,
     `${SITE_URL()}/academy`,
     `${SITE_URL()}/contact`,
     ...works.map((w) => `${SITE_URL()}/work/${w.slug}`),
