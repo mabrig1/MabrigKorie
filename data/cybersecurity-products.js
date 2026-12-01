@@ -3,7 +3,7 @@ module.exports = [
     "id": "cyberswarm",
     "group": "Learn & practise",
     "title": "CyberSwarm",
-    "description": "Start a free 30-minute browser-timed practice experience with fictional scenarios and feedback. No account or card needed.",
+    "description": "Start a free browser-timed practice experience with fictional scenarios and feedback. See the preview for its current duration. No account or card needed.",
     "url": "https://cyberswarm.mabrigkorie.org/preview",
     "status": "Free preview page retrieved 1 Dec 2026",
     "alternate": "https://mabrig-swarmlab.pages.dev/preview"
