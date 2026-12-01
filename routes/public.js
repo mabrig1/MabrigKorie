@@ -2,6 +2,7 @@ const express = require('express');
 const Work = require('../models/Work');
 const SocialLink = require('../models/SocialLink');
 const LATEST_APPS = require('../data/latest-apps');
+const UNDER_CONSTRUCTION = require('../data/under-construction');
 const CYBER_PRODUCTS = require('../data/cybersecurity-products');
 const { repairPublicWorkLink } = require('../services/publicLinkFixes');
 const router = express.Router();
@@ -201,6 +202,7 @@ router.get('/', async (req, res) => {
     byCategory,
     featuredProjects: FEATURED_PROJECTS,
     latestApps: LATEST_APPS,
+    underConstruction: UNDER_CONSTRUCTION,
     bioPoints: BIO_POINTS,
     socialLinks,
     stats,
@@ -259,6 +261,7 @@ Object.keys(CATEGORY_PAGES).forEach((slug) => {
       },
       page,
       works: slug === 'projects' ? withLatestApps(works) : works,
+      underConstruction: slug === 'projects' ? UNDER_CONSTRUCTION : [],
     });
   });
 });
