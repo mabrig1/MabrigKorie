@@ -3,10 +3,10 @@ module.exports = [
     "id": "cyberswarm",
     "group": "Learn & practise",
     "title": "CyberSwarm",
-    "description": "Controlled defensive cybersecurity simulations and holographic HTTP demonstration.",
+    "description": "Controlled defensive cybersecurity simulations and holographic HTTP demonstration. Timed 30-minute preview pending release.",
     "url": "https://mabrig-swarmlab.pages.dev/",
-    "status": "Existing studio address; new preview pending deployment",
-    "pending": "https://cyberswarm.mabrigkorie.org/"
+    "status": "Pages fallback; custom domain active in Cloudflare dashboard, DNS accessibility not yet confirmed",
+    "alternate": "https://cyberswarm.mabrigkorie.org/"
   },
   {
     "id": "cybersecurity",
@@ -53,18 +53,16 @@ module.exports = [
     "group": "Build & defend",
     "title": "SwarmVerify",
     "description": "Read-only HTTP/HTML verification of authorized websites; not a security certification.",
-    "url": "https://github.com/mabrig1/MABRIG-SwarmVerify",
-    "status": "Source repository; cloud custom domain not confirmed",
-    "pending": "https://swarmverify.mabrigkorie.org/"
+    "url": "https://appverify.mabrigkorie.org/",
+    "status": "Owner-confirmed AppVerify website; read-only authorized checks"
   },
   {
     "id": "realityshield",
     "group": "Digital safety",
     "title": "RealityShield AI",
-    "description": "Camera-first media authenticity and impersonation defence. Model-backed results require a configured forensic provider.",
-    "url": "https://github.com/mabrig1/MABRIG-RealityShield-AI",
-    "status": "Source repository; deployment and provider not confirmed",
-    "pending": "https://realityshield.mabrigkorie.org/"
+    "description": "Media fingerprints, header and URL syntax checks, plus optional owner-authorized free AI visual review; not validated forensic deepfake detection.",
+    "url": "https://realityshield.mabrigkorie.org/",
+    "status": "Owner-confirmed site; free-only upgrade merged, live version not verified"
   },
   {
     "id": "nchenwa",
