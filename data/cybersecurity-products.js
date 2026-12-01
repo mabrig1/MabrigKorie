@@ -41,6 +41,14 @@ module.exports = [
     "status": "Existing domain supplied by owner; current availability not independently verified"
   },
   {
+    "id": "agent-builder",
+    "group": "Build & defend",
+    "title": "MABRIG Agent Builder",
+    "description": "Visual agent workflow design, local simulation, validation and bounded owner-authorized AI execution for engineering and defensive review. No autonomous external security testing.",
+    "url": "https://swarmlab.mabrigkorie.org/builder/",
+    "status": "Existing address supplied by owner; live availability not independently verified"
+  },
+  {
     "id": "swarmverify",
     "group": "Build & defend",
     "title": "SwarmVerify",
