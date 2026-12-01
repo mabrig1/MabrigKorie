@@ -3,7 +3,7 @@ module.exports = [
     "id": "cyberswarm",
     "group": "Learn & practise",
     "title": "CyberSwarm",
-    "description": "Controlled defensive cybersecurity simulations and holographic HTTP demonstration. Timed 30-minute preview pending release.",
+    "description": "Controlled defensive cybersecurity simulations and holographic HTTP demonstration. Timed 30-minute preview code merged; live availability not verified.",
     "url": "https://mabrig-swarmlab.pages.dev/",
     "status": "Pages fallback; custom domain active in Cloudflare dashboard, DNS accessibility not yet confirmed",
     "alternate": "https://cyberswarm.mabrigkorie.org/"
@@ -21,7 +21,7 @@ module.exports = [
     "group": "Learn & practise",
     "title": "AI Penetration Testing & Agentic Cyber Defence",
     "description": "24 modules and 27 fictional practical laboratories; one-time ₦15,000 enrollment.",
-    "status": "Release pending; secure checkout not activated",
+    "status": "Merged course enrollment code; live checkout disabled in source configuration; deployment not verified",
     "pending": "https://aiuniversity.mabrigkorie.org/ai-penetration/"
   },
   {
