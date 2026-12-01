@@ -33,6 +33,14 @@ module.exports = [
     "status": "Product page and open-source scanner; managed services subject to confirmation"
   },
   {
+    "id": "swarmlab",
+    "group": "Build & defend",
+    "title": "MABRIG SwarmLab",
+    "description": "Human-governed multi-agent orchestration workspace for learning, engineering and defensive security workflows; simulated roles and optional bounded owner-operated AI features are distinct from the CyberSwarm classroom.",
+    "url": "https://swarmlab.mabrigkorie.org/",
+    "status": "Existing domain supplied by owner; current availability not independently verified"
+  },
+  {
     "id": "swarmverify",
     "group": "Build & defend",
     "title": "SwarmVerify",
