@@ -1,0 +1,28 @@
+name: Cybersecurity Command Centre checks
+on:
+  pull_request:
+    paths:
+      - 'data/cybersecurity-*.js'
+      - 'services/cybersecurity-command.js'
+      - 'routes/admin.js'
+      - 'views/admin/**'
+      - 'views/cybersecurity.ejs'
+      - 'public/js/cyber-command.js'
+      - 'public/css/cyber-command.css'
+      - 'test/cybersecurity-*.test.js'
+      - '.github/workflows/cybersecurity-command.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --ignore-scripts
+      - run: node --check services/cybersecurity-command.js
+      - run: node --check routes/admin.js
+      - run: node --check public/js/cyber-command.js
+      - run: node --test test/cybersecurity-command.test.js test/cybersecurity-directory.test.js
