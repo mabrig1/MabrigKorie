@@ -3,10 +3,10 @@ module.exports = [
     "id": "cyberswarm",
     "group": "Learn & practise",
     "title": "CyberSwarm",
-    "description": "Controlled defensive cybersecurity simulations and holographic HTTP demonstration. Timed 30-minute preview code merged; live availability not verified.",
-    "url": "https://mabrig-swarmlab.pages.dev/",
-    "status": "Pages fallback; custom domain active in Cloudflare dashboard, DNS accessibility not yet confirmed",
-    "alternate": "https://cyberswarm.mabrigkorie.org/"
+    "description": "Start a free 30-minute browser-timed practice experience with fictional scenarios and feedback. No account or card needed.",
+    "url": "https://cyberswarm.mabrigkorie.org/preview",
+    "status": "Free preview page retrieved 1 Dec 2026",
+    "alternate": "https://mabrig-swarmlab.pages.dev/preview"
   },
   {
     "id": "cybersecurity",
@@ -14,15 +14,15 @@ module.exports = [
     "title": "The Cyber Security of the Future",
     "description": "Comprehensive standalone cybersecurity course. One-time ₦30,000 enrollment.",
     "url": "https://aiuniversity.mabrigkorie.org/cybersecurity/",
-    "status": "Existing course route; checkout availability checked on site"
+    "status": "Course API reported live checkout 1 Dec 2026; completed transaction not verified"
   },
   {
     "id": "ai-penetration",
     "group": "Learn & practise",
     "title": "AI Penetration Testing & Agentic Cyber Defence",
-    "description": "24 modules and 27 fictional practical laboratories; one-time ₦15,000 enrollment.",
-    "status": "Merged course enrollment code; live checkout disabled in source configuration; deployment not verified",
-    "pending": "https://aiuniversity.mabrigkorie.org/ai-penetration/"
+    "description": "24 modules and 27 simulated practice laboratories. One-time ₦15,000 enrollment when checkout opens. Explore the course information now.",
+    "status": "Course page accessible; checkout disabled as reported 1 Dec 2026",
+    "url": "https://aiuniversity.mabrigkorie.org/ai-penetration/"
   },
   {
     "id": "devshield",
@@ -30,7 +30,7 @@ module.exports = [
     "title": "DevShield AI",
     "description": "Repository security reviews, DevSecOps, API protection and secure development.",
     "url": "/devshield",
-    "status": "Product page and open-source scanner; managed services subject to confirmation"
+    "status": "Landing page retrieved 1 Dec 2026; individual features not independently tested"
   },
   {
     "id": "swarmlab",
@@ -38,7 +38,7 @@ module.exports = [
     "title": "MABRIG SwarmLab",
     "description": "Human-governed multi-agent orchestration workspace for learning, engineering and defensive security workflows; simulated roles and optional bounded owner-operated AI features are distinct from the CyberSwarm classroom.",
     "url": "https://swarmlab.mabrigkorie.org/",
-    "status": "Existing domain supplied by owner; current availability not independently verified"
+    "status": "Landing page retrieved 1 Dec 2026; individual features not independently tested"
   },
   {
     "id": "agent-builder",
@@ -46,7 +46,7 @@ module.exports = [
     "title": "MABRIG Agent Builder",
     "description": "Visual agent workflow design, local simulation, validation and bounded owner-authorized AI execution for engineering and defensive review. No autonomous external security testing.",
     "url": "https://swarmlab.mabrigkorie.org/builder/",
-    "status": "Existing address supplied by owner; live availability not independently verified"
+    "status": "Landing page retrieved 1 Dec 2026; individual features not independently tested"
   },
   {
     "id": "swarmverify",
@@ -54,7 +54,7 @@ module.exports = [
     "title": "SwarmVerify",
     "description": "Read-only HTTP/HTML verification of authorized websites; not a security certification.",
     "url": "https://appverify.mabrigkorie.org/",
-    "status": "Owner-confirmed AppVerify website; read-only authorized checks"
+    "status": "Landing page retrieved 1 Dec 2026; individual features not independently tested"
   },
   {
     "id": "realityshield",
@@ -62,7 +62,7 @@ module.exports = [
     "title": "RealityShield AI",
     "description": "Media fingerprints, header and URL syntax checks, plus optional owner-authorized free AI visual review; not validated forensic deepfake detection.",
     "url": "https://realityshield.mabrigkorie.org/",
-    "status": "Owner-confirmed site; free-only upgrade merged, live version not verified"
+    "status": "Free-only capabilities API confirmed 1 Dec 2026; inference quality not verified"
   },
   {
     "id": "nchenwa",
@@ -70,6 +70,6 @@ module.exports = [
     "title": "NcheNwa",
     "description": "Family online safety and digital literacy prototype, not device enforcement or remote monitoring.",
     "url": "https://nchenwa.mabrigkorie.org/",
-    "status": "Previously used address; current availability not verified"
+    "status": "Landing page retrieved 1 Dec 2026; individual features not independently tested"
   }
 ];
