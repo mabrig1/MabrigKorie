@@ -6,8 +6,8 @@ const path = require('node:path');
 const latestApps = require('../data/latest-apps');
 
 const files = [
-  'data/latest-apps.js', 'routes/public.js', 'seed.js',
-  'views/academy.ejs', 'views/index.ejs', 'views/partials/footer.ejs'
+  'data/latest-apps.js', 'data/cybersecurity-products.js', 'routes/public.js', 'seed.js',
+  'views/academy.ejs', 'views/cybersecurity.ejs', 'views/index.ejs', 'views/partials/footer.ejs'
 ];
 const urls = new Set(latestApps.flatMap((app) => [app.live, app.repo]));
 for (const relativePath of files) {
