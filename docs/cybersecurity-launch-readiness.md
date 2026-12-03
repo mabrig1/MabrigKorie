@@ -1,0 +1,7 @@
+# Launch evidence — 2026-12-01
+
+Eight integration PRs merged; 17 associated PR workflow results passed. Public retrieval returned the expected cybersecurity gateway, CyberSwarm custom and Pages preview URLs, SwarmLab, Agent Builder, AppVerify, NcheNwa, DevShield landing page, specialist course information page, and RealityShield capabilities API. Admin dashboard retrieval required login. These observations do not demonstrate browser interaction, feature quality, authenticated access, or payments.
+
+Public catalog responses: CYBER-FUTURE-PRO NGN 30000, checkoutMode live; AI-PEN-2027 NGN 15000, checkoutMode disabled, 24 modules and 27 labs. Do not represent specialist checkout as available or collect a manual payment to bypass entitlement. Complete authorized Paystack test-mode sign-in, payment verification, refund/access revocation and unpaid-access checks before activating specialist live checkout. No real payment was made. Free preview countdown is browser-local, not fraud-resistant. RealityShield capabilities reported free-only OpenRouter routing and owner consent; no live inference test was performed.
+
+Launch recommendation: public education preview and product directory can be promoted as a public beta, subject to device smoke test. Commercial course enrollment remains conditional on end-to-end payment checks. No DNS, secrets, billing or live checkout configuration changed by this update.
