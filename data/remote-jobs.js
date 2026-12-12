@@ -12,7 +12,8 @@ module.exports = [
     "apply": "https://app.datalens.africa/job/b3c4d5e6-f7a8-9012-b3c4-d5e6f7a8b9c0",
     "fit": "AppVerify, VeriStamp, research verification",
     "note": "Submitted 12 December 2026; on-screen confirmation promised contact in 5–7 business days (18–22 December estimate). Do not duplicate. General contributor sign-ups paused; invitation-based registration available.",
-    "draft": "My project-based work in AI verification, evidence quality and research data review since 2024 includes AppVerify, VeriStamp and StatLab. I approach evaluation systematically, documenting uncertainty and applying consistent criteria. My portfolio demonstrates practical technical experience rather than formal annotation employment."
+    "draft": "My project-based work in AI verification, evidence quality and research data review since 2024 includes AppVerify, VeriStamp and StatLab. I approach evaluation systematically, documenting uncertainty and applying consistent criteria. My portfolio demonstrates practical technical experience rather than formal annotation employment.",
+    "checkedDate": "2026-12-12"
   },
   {
     "id": "datalens-annotation",
@@ -27,7 +28,8 @@ module.exports = [
     "apply": "https://app.datalens.africa/job/d5e6f7a8-b9c0-1234-d5e6-f7a8b9c0d1e2",
     "fit": "StatLab, Scholar, structured research data",
     "note": "Official careers listing includes Nigeria. Public application previously opened; upload CV and submit; account invitation may be separate.",
-    "draft": "I am interested in supporting accurate AI data annotation through structured classification and review. My independent research and StatLab projects involve working with structured data, checking consistency and documenting evidence. I am comfortable following detailed instructions, learning project-specific labeling guidelines and revising work in response to feedback."
+    "draft": "I am interested in supporting accurate AI data annotation through structured classification and review. My independent research and StatLab projects involve working with structured data, checking consistency and documenting evidence. I am comfortable following detailed instructions, learning project-specific labeling guidelines and revising work in response to feedback.",
+    "checkedDate": "2026-12-12"
   },
   {
     "id": "turing-video",
@@ -42,7 +44,8 @@ module.exports = [
     "apply": "https://work.turing.com/r/1BG3j6_r9L",
     "fit": "AI Video, storytelling, QA",
     "note": "Official description: no prior annotation required; two sample tasks, own work only. Contractor; 2 months adjustable. Confirm currently accepting applications after sign-in and PST overlap before committing.",
-    "draft": "My background combines video production, digital storytelling and AI workflow development. I can describe visible actions precisely, distinguish successful and failed task execution, and follow structured annotation instructions. I would bring the attention to sequence and detail developed in my multimedia and AI verification projects to this robotics video evaluation assignment."
+    "draft": "My background combines video production, digital storytelling and AI workflow development. I can describe visible actions precisely, distinguish successful and failed task execution, and follow structured annotation instructions. I would bring the attention to sequence and detail developed in my multimedia and AI verification projects to this robotics video evaluation assignment.",
+    "checkedDate": "2026-12-12"
   },
   {
     "id": "turing-image",
@@ -57,7 +60,8 @@ module.exports = [
     "apply": "https://work.turing.com/r/J3BbTdnJ7U",
     "fit": "AI Video, visual interpretation",
     "note": "Employer listing indexed recently; prior experience preferred, not required. Verify full details, Nigeria eligibility and availability before applying.",
-    "draft": "I develop multimedia content and AI-powered creative workflows, and I am accustomed to examining imagery and video for visual consistency and clarity. I would apply that experience to careful labeling, objective descriptions and guideline-based quality checks, while learning the specific annotation standards for the project."
+    "draft": "I develop multimedia content and AI-powered creative workflows, and I am accustomed to examining imagery and video for visual consistency and clarity. I would apply that experience to careful labeling, objective descriptions and guideline-based quality checks, while learning the specific annotation standards for the project.",
+    "checkedDate": "2026-12-12"
   },
   {
     "id": "turing-agent",
@@ -66,13 +70,14 @@ module.exports = [
     "type": "Agentic AI",
     "level": "Verify",
     "geo": "Nigeria listed in prior inspection",
-    "hours": "Confirm contract commitment",
+    "hours": "Minimum 20 h/week, 4 h/day, 4 h PST overlap",
     "pay": "Not disclosed",
     "url": "https://work.turing.com/r/kzseiF6l67",
     "apply": "https://work.turing.com/r/kzseiF6l67",
     "fit": "SwarmLab, AppVerify, JSON, SQL",
-    "note": "Prior browser inspection found login requirement. Confirm availability and technical prerequisites. Complete coding assessment independently.",
-    "draft": "I build agentic AI applications through MABRIG Technologies, including SwarmLab and AppVerify, with practical experience in LLM integrations, structured data, human review and workflow verification. I am interested in evaluating tool-using agents for task completion, instruction adherence and grounded outputs. My GitHub portfolio provides concrete examples of the systems I develop."
+    "note": "Official employer index rechecked 12 Dec 2026; Nigeria listed and 60-minute evaluation advertised. Account sign-in required. Confirm active status, skills and schedule; complete assessment independently.",
+    "draft": "I build agentic AI applications through MABRIG Technologies, including SwarmLab and AppVerify, with practical experience in LLM integrations, structured data, human review and workflow verification. I am interested in evaluating tool-using agents for task completion, instruction adherence and grounded outputs. My GitHub portfolio provides concrete examples of the systems I develop.",
+    "checkedDate": "2026-12-12"
   },
   {
     "id": "turing-function",
@@ -87,7 +92,8 @@ module.exports = [
     "apply": "https://work.turing.com/r/WlNMUPfnog",
     "fit": "SwarmLab, API workflows, JSON",
     "note": "Requires Turing account; verify vacancy and requirements after sign-in. No AI assistance on assessments if prohibited.",
-    "draft": "My work building agentic systems includes connecting LLMs to APIs and structured workflows, separating planning from execution and introducing human oversight. I am interested in creating and reviewing multi-turn tool-use scenarios with clearly defined expected actions, error handling and reliable function arguments. Relevant projects include SwarmLab and AppVerify."
+    "draft": "My work building agentic systems includes connecting LLMs to APIs and structured workflows, separating planning from execution and introducing human oversight. I am interested in creating and reviewing multi-turn tool-use scenarios with clearly defined expected actions, error handling and reliable function arguments. Relevant projects include SwarmLab and AppVerify.",
+    "checkedDate": "2026-12-12"
   },
   {
     "id": "meridial-audio",
@@ -102,7 +108,8 @@ module.exports = [
     "apply": "https://job-boards.greenhouse.io/agency/jobs/4787632101",
     "fit": "Agentic AI, multimedia, technical support scenarios",
     "note": "Official form requires education degree/discipline/dates, English fluency, quality microphone, secure computer and internet. Verify truthful options and equipment; do not invent degree.",
-    "draft": "My portfolio combines AI-agent workflows, technical communication and multimedia content creation. I am interested in testing conversational audio systems against realistic scenarios and assessing instruction adherence, task completion, naturalness and structured tool use. I can demonstrate my agent-development work through SwarmLab and my digital media portfolio."
+    "draft": "My portfolio combines AI-agent workflows, technical communication and multimedia content creation. I am interested in testing conversational audio systems against realistic scenarios and assessing instruction adherence, task completion, naturalness and structured tool use. I can demonstrate my agent-development work through SwarmLab and my digital media portfolio.",
+    "checkedDate": "2026-12-12"
   },
   {
     "id": "meridial-vocal",
@@ -117,7 +124,8 @@ module.exports = [
     "apply": "https://job-boards.greenhouse.io/agency/jobs/4861115101",
     "fit": "Gospel artist, music production and audio creation",
     "note": "Requires musical literacy, pitch control, recording competence, professional equipment and quiet studio; form requires education details. Only apply if these can be demonstrated truthfully.",
-    "draft": "I am a gospel recording artist and digital content creator with a portfolio of published music. I am interested in producing consistent vocal training examples that follow detailed tonal and rhythmic instructions. I would welcome an opportunity to demonstrate my actual recording and performance capability against the project's technical standards."
+    "draft": "I am a gospel recording artist and digital content creator with a portfolio of published music. I am interested in producing consistent vocal training examples that follow detailed tonal and rhythmic instructions. I would welcome an opportunity to demonstrate my actual recording and performance capability against the project's technical standards.",
+    "checkedDate": "2026-12-12"
   },
   {
     "id": "meridial-social",
@@ -132,7 +140,8 @@ module.exports = [
     "apply": "https://job-boards.greenhouse.io/agency/jobs/4816104101",
     "fit": "Content creation, editorial judgment, social media",
     "note": "Indexed employer listing; full page could not be reopened on 12 Dec. Verify location, open status and education requirements.",
-    "draft": "As an author and digital content creator, I work with social media content across formats and platforms. My research and AI evaluation projects also emphasize consistent evidence labeling and careful interpretation. I am interested in applying these skills to guideline-driven social media annotation, documenting ambiguous cases and maintaining consistent judgments."
+    "draft": "As an author and digital content creator, I work with social media content across formats and platforms. My research and AI evaluation projects also emphasize consistent evidence labeling and careful interpretation. I am interested in applying these skills to guideline-driven social media annotation, documenting ambiguous cases and maintaining consistent judgments.",
+    "checkedDate": "2026-12-12"
   },
   {
     "id": "micro1-domain",
@@ -147,7 +156,8 @@ module.exports = [
     "apply": "https://jobs.micro1.ai/post/c476c74d-96cc-4254-ab50-282849e9de5b",
     "fit": "AppVerify, VeriStamp, human oversight",
     "note": "Official listing seeks hands-on evaluation or RLHF experience; prior run reached sign-in. Demonstrate project-based evaluation, not formal RLHF experience unless verified.",
-    "draft": "I develop practical AI assurance and verification workflows, including AppVerify and VeriStamp. My independent research focuses on grounded outputs, human oversight, verification costs and reproducibility. I am interested in applying that experience to structured model response evaluation, identifying unsupported claims and documenting clear rationales for quality judgments."
+    "draft": "I develop practical AI assurance and verification workflows, including AppVerify and VeriStamp. My independent research focuses on grounded outputs, human oversight, verification costs and reproducibility. I am interested in applying that experience to structured model response evaluation, identifying unsupported claims and documenting clear rationales for quality judgments.",
+    "checkedDate": "2026-12-12"
   },
   {
     "id": "micro1-fullstack",
@@ -162,7 +172,8 @@ module.exports = [
     "apply": "https://jobs.micro1.ai/post/6eaddeae-5640-4abc-bb64-71838f437056",
     "fit": "Next.js, TypeScript, Node.js, FastAPI, GitHub",
     "note": "Employer listing indexed; full page inaccessible during research. Check active status and mandatory years or credentials before applying.",
-    "draft": "I am a self-directed full-stack and agentic AI developer with project-based professional work since 2024. My portfolio includes applications using Next.js, React, TypeScript, Node.js, FastAPI and database integrations. I am interested in evaluating AI-generated code for correctness, maintainability and adherence to requirements, and can provide repository examples for review."
+    "draft": "I am a self-directed full-stack and agentic AI developer with project-based professional work since 2024. My portfolio includes applications using Next.js, React, TypeScript, Node.js, FastAPI and database integrations. I am interested in evaluating AI-generated code for correctness, maintainability and adherence to requirements, and can provide repository examples for review.",
+    "checkedDate": "2026-12-12"
   },
   {
     "id": "micro1-video",
@@ -177,7 +188,8 @@ module.exports = [
     "apply": "https://jobs.micro1.ai/post/8811c1b3-efa7-4a5e-b332-50743f90a05a",
     "fit": "AI Video, digital media, content review",
     "note": "Employer listing indexed; full page not accessible at research time. Verify active status and requirements.",
-    "draft": "I create digital video content and build AI multimedia workflows. I am interested in carefully describing visual content, applying consistent labels and reviewing examples for accuracy. My technical and creative background supports structured documentation, attention to detail and continuous improvement through feedback."
+    "draft": "I create digital video content and build AI multimedia workflows. I am interested in carefully describing visual content, applying consistent labels and reviewing examples for accuracy. My technical and creative background supports structured documentation, attention to detail and continuous improvement through feedback.",
+    "checkedDate": "2026-12-12"
   },
   {
     "id": "welo-igbo",
@@ -192,7 +204,8 @@ module.exports = [
     "apply": "https://jobs.lever.co/weloglobal/33820f32-510e-4dde-9488-bc7f47ad4b3c",
     "fit": "Authorship, linguistic review — conditional",
     "note": "Not an active vacancy. Apply only if Igbo and English proficiency requirements are met; language proficiency not yet confirmed.",
-    "draft": "I am a Nigerian author and independent AI developer interested in supporting language-data quality and culturally appropriate AI evaluation. My writing and research experience supports careful editorial judgment and structured review. I would be glad to demonstrate my actual language proficiency through the appropriate assessment if I meet the network's language requirements."
+    "draft": "I am a Nigerian author and independent AI developer interested in supporting language-data quality and culturally appropriate AI evaluation. My writing and research experience supports careful editorial judgment and structured review. I would be glad to demonstrate my actual language proficiency through the appropriate assessment if I meet the network's language requirements.",
+    "checkedDate": "2026-12-12"
   },
   {
     "id": "raterx",
@@ -207,7 +220,8 @@ module.exports = [
     "apply": "https://raterx.ai/careers",
     "fit": "AppVerify, VeriStamp, research and content evaluation",
     "note": "Expression of interest, not an active vacancy. Prior browser inspection reported required CV attachment.",
-    "draft": "I am an independent AI developer, author and researcher based in Nigeria. My work on AI verification, evidence review and agentic systems aligns with evaluation and data quality projects. I would welcome consideration for assignments involving model response quality, factual accuracy, content evaluation or structured annotation."
+    "draft": "I am an independent AI developer, author and researcher based in Nigeria. My work on AI verification, evidence review and agentic systems aligns with evaluation and data quality projects. I would welcome consideration for assignments involving model response quality, factual accuracy, content evaluation or structured annotation.",
+    "checkedDate": "2026-12-12"
   },
   {
     "id": "oneforma-search",
@@ -222,7 +236,8 @@ module.exports = [
     "apply": "https://www.oneforma.com/projects/search-relevance-annotator/",
     "fit": "Scholar, research search and source verification",
     "note": "Official project indexed; full page inaccessible. Confirm country availability inside project catalog. No application fee.",
-    "draft": "My independent research and Scholar workflows involve assessing relevance, checking source quality and organizing evidence. I am interested in applying these skills to search-relevance evaluation, with consistent judgments based on written guidelines and clear explanations of uncertain or ambiguous results."
+    "draft": "My independent research and Scholar workflows involve assessing relevance, checking source quality and organizing evidence. I am interested in applying these skills to search-relevance evaluation, with consistent judgments based on written guidelines and clear explanations of uncertain or ambiguous results.",
+    "checkedDate": "2026-12-12"
   },
   {
     "id": "oneforma-audio",
@@ -237,6 +252,103 @@ module.exports = [
     "apply": "https://www.oneforma.com/join/kawaii-v2/",
     "fit": "Audio content, listening and structured review",
     "note": "Indexed official project says annotation experience helpful but not required. Verify language and country eligibility; page could not be reopened.",
-    "draft": "My creative work includes digital audio and music content, alongside technical AI projects requiring structured quality review. I am interested in speech annotation assignments that involve careful listening, accurate labeling and consistent application of project instructions. I would first confirm that I meet the required language and equipment criteria."
+    "draft": "My creative work includes digital audio and music content, alongside technical AI projects requiring structured quality review. I am interested in speech annotation assignments that involve careful listening, accurate labeling and consistent application of project instructions. I would first confirm that I meet the required language and equipment criteria.",
+    "checkedDate": "2026-12-12"
+  },
+  {
+    "id": "turing-context-eval",
+    "company": "Turing",
+    "role": "Creative Data Annotation — Text Situated Alignment Generalist",
+    "type": "Evaluation",
+    "level": "Verify",
+    "geo": "Nigeria eligibility to confirm",
+    "hours": "Short-term pilot; verify exact hours",
+    "pay": "Not disclosed",
+    "url": "https://work.turing.com/r/R-ad0aNRQj",
+    "apply": "https://work.turing.com/r/R-ad0aNRQj",
+    "fit": "Authorship, storytelling, contextual reasoning, human-AI interaction",
+    "note": "Employer search index describes a creative human-AI interaction evaluation pilot. Full page could not be reopened on 12 Dec 2026. Confirm open status, Nigeria eligibility, qualifications and schedule before applying.",
+    "draft": "My background combines authorship, creative writing, educational content and practical AI development. I am interested in evaluating whether AI-generated advice accounts for the context of realistic user situations. My writing experience and work on AI evaluation workflows support careful interpretation, clear rationales and consistent application of assessment guidelines.",
+    "checkedDate": "2026-12-12"
+  },
+  {
+    "id": "turing-ai-data",
+    "company": "Turing",
+    "role": "AI Data Annotator — Technical Writing",
+    "type": "Annotation",
+    "level": "Verify",
+    "geo": "Nigeria eligibility to confirm",
+    "hours": "Indexed: 20 h/week, 4 h/day, 4 h PST overlap",
+    "pay": "Not disclosed",
+    "url": "https://work.turing.com/r/x_p1-AMgm9",
+    "apply": "https://work.turing.com/r/x_p1-AMgm9",
+    "fit": "Technical writing, structured evaluation, research",
+    "note": "Employer search index found the role; full listing inaccessible on 12 Dec 2026. Confirm country, current vacancy and all required credentials before applying.",
+    "draft": "I am an independent author, researcher and developer with experience creating structured technical and educational content. My work on Scholar, AppVerify and StatLab involves evidence organization and quality checks. I would apply those skills to accurate annotation, guideline adherence and concise documentation of ambiguous examples.",
+    "checkedDate": "2026-12-12"
+  },
+  {
+    "id": "meridial-qa",
+    "company": "Meridial",
+    "role": "AI QA Trainer — LLM Evaluation",
+    "type": "Evaluation",
+    "level": "Verify",
+    "geo": "Worldwide remote",
+    "hours": "Contract; confirm hours",
+    "pay": "$6–$65/h advertised; not guaranteed",
+    "url": "https://job-boards.greenhouse.io/agency/jobs/4676601101",
+    "apply": "https://job-boards.greenhouse.io/agency/jobs/4676601101",
+    "fit": "AppVerify, VeriStamp, SwarmLab, AI assurance",
+    "note": "Official listing rechecked 12 Dec 2026. Degree described as ideal, but application has mandatory degree, discipline and education dates. Do not invent them. Mid-senior role; secure computer and high-speed internet required. Confirm truthful non-degree options first.",
+    "draft": "My independent work on AppVerify, VeriStamp and SwarmLab focuses on grounding, model response quality, human oversight and agentic workflow reliability. I am interested in contributing to structured LLM quality evaluation, documenting reproducible failure cases and developing clear assessment criteria. My portfolio demonstrates project-based technical experience; my education is self-directed.",
+    "checkedDate": "2026-12-12"
+  },
+  {
+    "id": "turing-reasoning",
+    "company": "Turing",
+    "role": "LLM Trainer — Reasoning Specialist",
+    "type": "Evaluation",
+    "level": "Verify",
+    "geo": "Remote; Nigeria not stated in opened page",
+    "hours": "Full-time advertised; conflicts with 20 h/week target unless flexible",
+    "pay": "Not disclosed",
+    "url": "https://work.turing.com/r/E8IOj50dus",
+    "apply": "https://work.turing.com/r/E8IOj50dus",
+    "fit": "Authorship, AI University, prompt development and general reasoning",
+    "note": "Official page opened 12 Dec 2026 but cached copy is older. Requires excellent spoken and written English and broad general knowledge. Confirm language proficiency, active status, Nigeria eligibility and part-time availability; skip if full-time mandatory.",
+    "draft": "My portfolio includes educational content development, long-form writing and AI-powered research tools. I am interested in creating clear, factually grounded prompts across general knowledge and technology categories. I would bring a structured approach to checking clarity, relevance and reasoning quality, while documenting uncertainty rather than making unsupported claims.",
+    "checkedDate": "2026-12-12"
+  },
+  {
+    "id": "meridial-latex",
+    "company": "Meridial",
+    "role": "LaTeX Specialist — Freelance AI Trainer",
+    "type": "Engineering",
+    "level": "Verify",
+    "geo": "Worldwide remote in employer index",
+    "hours": "Confirm contract hours",
+    "pay": "Not verified",
+    "url": "https://job-boards.greenhouse.io/agency/jobs/4851533101",
+    "apply": "https://job-boards.greenhouse.io/agency/jobs/4851533101",
+    "fit": "Scientific writing, document automation; conditional on LaTeX proficiency",
+    "note": "Employer listing indexed; full page inaccessible on 12 Dec 2026. Do not claim expert LaTeX ability without demonstrable examples; check education and requirements.",
+    "draft": "I work on scientific manuscripts, research documentation and document automation as an independent researcher and software developer. I am interested in benchmark tasks involving technical document structure and reproducibility, provided my actual LaTeX skills meet the project's requirements. I can share relevant writing and software samples for evaluation.",
+    "checkedDate": "2026-12-12"
+  },
+  {
+    "id": "oneforma-maps",
+    "company": "OneForma",
+    "role": "Map Search Evaluator Projects",
+    "type": "Evaluation",
+    "level": "Verify",
+    "geo": "Project-specific; Nigeria unconfirmed",
+    "hours": "Flexible hours advertised",
+    "pay": "Not disclosed",
+    "url": "https://www.oneforma.com/join/maps//",
+    "apply": "https://www.oneforma.com/join/maps//",
+    "fit": "Research relevance, source checking, local context",
+    "note": "Official program advertises remote map query evaluation; verify Nigeria availability in project catalogue. This is a program landing page, not a confirmed Nigeria-specific assignment.",
+    "draft": "My independent research involves assessing relevance and comparing source evidence, and I am interested in applying consistent criteria to map search results and local information. I would follow project instructions carefully, record uncertainty and maintain consistent quality across evaluation tasks.",
+    "checkedDate": "2026-12-12"
   }
 ];
