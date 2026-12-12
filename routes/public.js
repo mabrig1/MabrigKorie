@@ -5,6 +5,8 @@ const LATEST_APPS = require('../data/latest-apps');
 const CYBER_PRODUCTS = require('../data/cybersecurity-products');
 const { repairPublicWorkLink } = require('../services/publicLinkFixes');
 const router = express.Router();
+const { requireAdmin } = require('../middleware/auth');
+const REMOTE_JOBS = require('../data/remote-jobs');
 
 const SITE_NAME = 'Mabrig Korie';
 const SITE_URL = () => process.env.SITE_URL || 'https://mabrigkorie.org';
@@ -226,6 +228,14 @@ router.get('/devshield', (req, res) => {
     }
   });
 });
+
+
+// Founder-only remote job application workspace; never cache personal tracking pages.
+router.get('/remotejobs', (req, res, next) => {
+  res.set('Cache-Control', 'private, no-store');
+  res.set('X-Robots-Tag', 'noindex, nofollow');
+  next();
+}, requireAdmin, (req, res) => res.render('remotejobs', { jobs: REMOTE_JOBS }));
 
 router.get('/contact', (req, res) => {
   SocialLink.find()
