@@ -86,16 +86,17 @@
           <p>An edge-preserving filter removes JPEG and GIF blocking <em>before</em> enlarging, so the
              flaws are not magnified along with the picture.</p></article>
         <article class="up-card"><span class="n">02</span>
-          <h3>Lanczos-3 resampling</h3>
-          <p>The same high-quality filter professional tools use, run as two separable passes in WebGL2.</p></article>
+          <h3>Lanczos-3 in linear light</h3>
+          <p>The high-quality filter professional tools use, run in WebGL2 in light-linear colour (16-bit
+             where supported), so fine detail keeps its true brightness instead of going dark.</p></article>
         <article class="up-card"><span class="n">03</span>
           <h3>No halos</h3>
-          <p>Anti-ringing pulls each pixel back towards its nearest neighbours. On a hard edge that cuts
-             overshoot from 21 levels to 3, while leaving the edge itself exactly as sharp.</p></article>
+          <p>Anti-ringing pulls each pixel back towards its nearest neighbours. On a hard test edge that
+             cuts overshoot from 21 levels to 0, and transparent edges keep their colour.</p></article>
         <article class="up-card"><span class="n">04</span>
           <h3>Nothing leaves your device</h3>
-          <p>No upload, no server, no model weights to download. A 640&times;360 frame reached full 4K in
-             47&nbsp;ms in testing with no GPU at all.</p></article>
+          <p>No upload, no server, no model weights to download. The work runs in a background thread;
+             a 640&times;360 frame reached full 4K in under a second in testing with no GPU at all.</p></article>
       </div>
     </div>
   </section>
