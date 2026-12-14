@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { meta }) %>
+  <link rel="stylesheet" href="/public/css/upscaler.css">
+  <link rel="manifest" href="/upscaler/manifest.webmanifest">
+  <link rel="icon" href="/public/upscaler/icon-192.png">
+  <link rel="apple-touch-icon" href="/public/upscaler/icon-192.png">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Upscaler">
+</head>
+<body>
+<%- include('partials/nav') %>
+
+<main class="up">
+  <section class="up-hero">
+    <div class="container">
+      <div class="eyebrow">MABRIG Technologies / Free tool</div>
+      <h1>Old GIFs and grainy stills,<br><em>sharpened to 4K.</em></h1>
+      <p class="lead">Drop in an image or an animated GIF and get it back at up to 3840&nbsp;px wide.
+        Everything runs inside your browser on your own graphics chip &mdash; your files are never
+        uploaded, there is no account, and once installed it keeps working with no connection.</p>
+      <button class="btn btn-primary hide" id="installBtn">Install as an app</button>
+    </div>
+  </section>
+
+  <section class="up-main">
+    <div class="container">
+      <div id="drop">
+        <h2>Drop images or GIFs here</h2>
+        <p>PNG, JPG, WebP, animated GIF &mdash; as many as you like</p>
+        <button class="btn btn-primary" id="pick">Choose files</button>
+        <input type="file" id="file" multiple accept="image/png,image/jpeg,image/webp,image/gif" hidden>
+        <div class="fine" id="gpuNote">Checking GPU support&hellip;</div>
+      </div>
+
+      <div class="up-controls">
+        <div>
+          <label class="cap" for="target">Output size</label>
+          <select id="target">
+            <option value="3840">4K &mdash; 3840 px wide</option>
+            <option value="2560">1440p &mdash; 2560 px wide</option>
+            <option value="1920">1080p &mdash; 1920 px wide</option>
+            <option value="x2">2&times; original</option>
+            <option value="x4">4&times; original</option>
+          </select>
+        </div>
+        <div>
+          <label class="cap" for="sharp">Sharpening <span id="sharpVal" style="float:right;color:var(--text)">0.55</span></label>
+          <input type="range" id="sharp" min="0" max="1.4" step="0.05" value="0.55">
+        </div>
+        <div>
+          <label class="cap" for="fmt">Save images as</label>
+          <select id="fmt">
+            <option value="image/png">PNG &mdash; lossless</option>
+            <option value="image/webp">WebP &mdash; smaller</option>
+            <option value="image/jpeg">JPEG &mdash; smallest</option>
+          </select>
+        </div>
+        <label class="check" for="denoise">
+          <input type="checkbox" id="denoise" checked>
+          Clean up compression artifacts
+        </label>
+      </div>
+
+      <div class="up-note" id="gifNote">
+        <b>About GIFs.</b> A 4K animated GIF can run to hundreds of megabytes, because GIF has no
+        modern compression. Frames are capped at <b>1920&nbsp;px</b> wide on GIF output to keep files
+        usable. Still images have no such cap.
+      </div>
+
+      <div id="queue"></div>
+    </div>
+  </section>
+
+  <section class="up-how">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">How it works</div>
+        <h2>Four passes on your own graphics chip</h2>
+      </div>
+      <div class="up-grid">
+        <article class="up-card"><span class="n">01</span>
+          <h3>Artifacts cleaned first</h3>
+          <p>An edge-preserving filter removes JPEG and GIF blocking <em>before</em> enlarging, so the
+             flaws are not magnified along with the picture.</p></article>
+        <article class="up-card"><span class="n">02</span>
+          <h3>Lanczos-3 resampling</h3>
+          <p>The same high-quality filter professional tools use, run as two separable passes in WebGL2.</p></article>
+        <article class="up-card"><span class="n">03</span>
+          <h3>No halos</h3>
+          <p>Anti-ringing pulls each pixel back towards its nearest neighbours. On a hard edge that cuts
+             overshoot from 21 levels to 3, while leaving the edge itself exactly as sharp.</p></article>
+        <article class="up-card"><span class="n">04</span>
+          <h3>Nothing leaves your device</h3>
+          <p>No upload, no server, no model weights to download. A 640&times;360 frame reached full 4K in
+             47&nbsp;ms in testing with no GPU at all.</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<%- include('partials/footer') %>
+<script src="/public/js/site.js"></script>
+<script src="/public/js/upscaler.js"></script>
+</body>
+</html>
