@@ -1,4 +1,5 @@
 const express = require('express');
+const path = require('path');
 const Work = require('../models/Work');
 const SocialLink = require('../models/SocialLink');
 const LATEST_APPS = require('../data/latest-apps');
@@ -230,6 +231,38 @@ router.get('/devshield', (req, res) => {
 });
 
 
+// Upscaler: a client-side image and GIF upscaler. Everything runs in the
+// visitor's browser, so there is no upload, no queue and no server cost.
+// The page is canonically /upscaler/ WITH the trailing slash: a service
+// worker scoped to "/upscaler/" does not control the slashless URL, so the
+// installed app would silently lose its offline support without this redirect.
+router.get('/upscaler', (req, res) => {
+  if (req.path !== '/upscaler/') return res.redirect(301, '/upscaler/');
+  res.render('upscaler', {
+    siteName: SITE_NAME,
+    siteUrl: SITE_URL(),
+    meta: {
+      title: 'Upscaler — turn GIFs and low-res images into 4K | Mabrig Korie',
+      description: 'Free in-browser upscaler. Enlarge images and animated GIFs to 4K on your own device — nothing is uploaded, no account, and it works offline once installed.',
+      url: `${SITE_URL()}/upscaler/`,
+      keywords: 'image upscaler, GIF upscaler, 4K upscaling, free upscaler, browser upscaler, Lanczos, no upload'
+    }
+  });
+});
+
+// Served from /upscaler/ rather than /public/ so the worker's scope covers the page.
+router.get('/upscaler/sw.js', (req, res) => {
+  res.type('application/javascript');
+  res.set('Cache-Control', 'no-cache');
+  res.sendFile(path.join(__dirname, '..', 'public', 'upscaler', 'sw.js'));
+});
+
+router.get('/upscaler/manifest.webmanifest', (req, res) => {
+  res.type('application/manifest+json');
+  res.sendFile(path.join(__dirname, '..', 'public', 'upscaler', 'manifest.webmanifest'));
+});
+
+
 // Founder-only remote job application workspace; never cache personal tracking pages.
 router.get('/remotejobs', (req, res, next) => {
   res.set('Cache-Control', 'private, no-store');
@@ -300,6 +333,7 @@ router.get('/sitemap.xml', async (req, res) => {
     `${SITE_URL()}/devshield`,
     `${SITE_URL()}/cybersecurity`,
     `${SITE_URL()}/academy`,
+    `${SITE_URL()}/upscaler/`,
     `${SITE_URL()}/contact`,
     ...works.map((w) => `${SITE_URL()}/work/${w.slug}`),
   ];
