@@ -156,3 +156,53 @@ test('animated GIF: frame count, per-frame delays and loop count are preserved',
       assert.deepEqual(errors, []);
     } finally { await browser.close(); s.close(); }
   });
+
+// Video: needs ffmpeg/ffprobe on the test machine to make and inspect the clip.
+const { execFileSync } = require('node:child_process');
+const os = require('node:os');
+let hasFfmpeg = true;
+try { execFileSync('ffmpeg', ['-version'], { stdio: 'ignore' }); } catch { hasFfmpeg = false; }
+
+test('video: a WebM clip upscales to 720p with every frame, the sound and the right way up',
+  { skip: !chromium ? 'playwright is not installed' : !hasFfmpeg && 'ffmpeg is not installed' }, async () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'upv-'));
+    const clip = path.join(dir, 'in.webm');
+    // 160x90: top half red, bottom half blue, green square top-left; 10 frames with sound
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i',
+      'color=red:s=160x90:r=10:d=1,drawbox=x=0:y=45:w=160:h=45:color=blue:t=fill,drawbox=x=0:y=0:w=12:h=12:color=lime:t=fill',
+      '-f', 'lavfi', '-i', 'sine=frequency=440:duration=1', '-c:v', 'libvpx-vp9', '-c:a', 'libopus',
+      '-pix_fmt', 'yuv420p', '-shortest', clip]);
+    const { s, origin } = await app();
+    const browser = await chromium.launch();
+    try {
+      const page = await browser.newPage();
+      const errors = [];
+      page.on('pageerror', (e) => errors.push(e));
+      await page.goto(`${origin}/upscaler/`);
+      await page.waitForFunction(() => /GPU ready/.test(document.getElementById('gpuNote').textContent), null, { timeout: 30000 });
+      await page.selectOption('#target', '1280');
+      await page.setInputFiles('#file', clip);
+      await page.waitForFunction(() => /^Done/.test(document.querySelector('.item .status')?.textContent || '')
+        || document.querySelector('.item .status.err'), null, { timeout: 300000 });
+      const status = await page.textContent('.item .status');
+      assert.match(status, /^Done/, status);
+      const b64 = await page.evaluate(async () => {
+        const b = new Uint8Array(await (await fetch(document.querySelector('.item video').src)).arrayBuffer());
+        let t = ''; for (const v of b) t += String.fromCharCode(v); return btoa(t);
+      });
+      const out = path.join(dir, 'out.' + (await page.textContent('.item .acts .dims, .item [data-role=acts] .dims')).split('.').pop());
+      fs.writeFileSync(out, Buffer.from(b64, 'base64'));
+      const info = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-count_frames', '-show_entries',
+        'stream=codec_type,width,height,nb_read_frames', '-of', 'json', out]));
+      const v = info.streams.find(x => x.codec_type === 'video');
+      assert.deepEqual([v.width, v.height, +v.nb_read_frames], [1280, 720, 10]);
+      assert.ok(info.streams.some(x => x.codec_type === 'audio'), 'sound kept');
+      const d = execFileSync('ffmpeg', ['-v', 'error', '-i', out, '-frames:v', '1', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
+        { maxBuffer: 64 << 20 });
+      const px = (x, y) => [...d.subarray((y * 1280 + x) * 3, (y * 1280 + x) * 3 + 3)];
+      assert.ok(px(30, 30)[1] > 180 && px(30, 30)[0] < 80, `green marker stays top-left: ${px(30, 30)}`);
+      assert.ok(px(640, 150)[0] > 180, `top is red: ${px(640, 150)}`);
+      assert.ok(px(640, 600)[2] > 180, `bottom is blue: ${px(640, 600)}`);
+      assert.deepEqual(errors, []);
+    } finally { await browser.close(); s.close(); }
+  });
