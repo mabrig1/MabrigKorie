@@ -210,6 +210,8 @@ router.get('/', async (req, res) => {
   });
 });
 
+router.get('/research/gastrointestinal-health', (req, res) => res.render('gastrointestinal-health'));
+
 router.get('/academy', async (req, res) => {
   const socialLinks = await SocialLink.find().sort({ order: 1 });
   res.render('academy', { siteName:SITE_NAME, siteUrl:SITE_URL(), meta:{ title:'MABRIG Tech+ Academy — Learn. Build. Research. Fund. Earn.', description:'MABRIG Tech+ Academy connects digital skills, full-stack and AI development, FINTIGEN technology education, research, grants, funding and secure development into practical learning pathways.', url:`${SITE_URL()}/academy`, keywords:'MABRIG Tech+ Academy, Nigeria digital skills, UNN digital training, AI training, full stack development, FINTIGEN, AfriGrant Pipeline, BuildRx' }, schools:ACADEMY_SCHOOLS, socialLinks });
@@ -333,6 +335,7 @@ router.get('/sitemap.xml', async (req, res) => {
     `${SITE_URL()}/devshield`,
     `${SITE_URL()}/cybersecurity`,
     `${SITE_URL()}/academy`,
+    `${SITE_URL()}/research/gastrointestinal-health`,
     `${SITE_URL()}/upscaler/`,
     `${SITE_URL()}/contact`,
     ...works.map((w) => `${SITE_URL()}/work/${w.slug}`),
