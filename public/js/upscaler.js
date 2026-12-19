@@ -60,7 +60,8 @@ const backend = (() => {
       });
     }
     return kind === 'gif' ? r.jobs.upscaleGif(await file.arrayBuffer(), ctl, progress)
-                          : r.jobs.upscaleImage(file, ctl, progress);
+         : kind === 'video' ? r.jobs.upscaleVideo(file, ctl, progress)
+         : r.jobs.upscaleImage(file, ctl, progress);
   }
   return { ready, run };
 })();
@@ -123,20 +124,56 @@ function addJob(file){
 
 async function process(file, ui, ctl){
   const isGif = file.type === 'image/gif' || /\.gif$/i.test(file.name);
+  const isVideo = isVideoFile(file);
   const progress = (p, msg, info) => {
     if (msg) ui.set(msg);
     ui.prog(p);
     if (info) ui.dims.innerHTML = `${info.srcW}×${info.srcH}${info.frames ? ` · ${info.frames} frames` : ''}`
+                                + `${info.seconds ? ` · ${info.seconds.toFixed(1)} s` : ''}`
                                 + ` <span class="arrow">→</span> ${info.w}×${info.h}`;
   };
-  const r = await backend.run(isGif ? 'gif' : 'image', file, ctl, progress);
-  if (isGif){
+  const r = await backend.run(isGif ? 'gif' : isVideo ? 'video' : 'image', file, ctl, progress);
+  if (isVideo){
+    finishVideo(ui, r.blob, `${baseName(file.name)}_${r.w}x${r.h}.${r.ext.replace(/^\./, '')}`, r.w, r.h);
+    const notes = [];
+    if (r.capped) notes.push(`made at ${r.w}×${r.h}, the largest size this browser can encode`);
+    if (r.audioDropped) notes.push('the sound could not be kept in this browser');
+    if (notes.length) ui.set(`Done — ${notes.join('; ')}. ${fmtBytes(r.blob.size)}`, 'warn');
+  } else if (isGif){
     finish(ui, file, r.blob, `${baseName(file.name)}_${r.w}x${r.h}.gif`, r.w, r.h);
     if (r.capped) ui.set(`Done — capped at ${MAX_GIF_WIDTH} px wide to keep the file usable. ${fmtBytes(r.blob.size)}`, 'warn');
   } else {
     const ext = ctl.fmt.split('/')[1].replace('jpeg', 'jpg');
     finish(ui, file, r.blob, `${baseName(file.name)}_${r.w}x${r.h}.${ext}`, r.w, r.h);
   }
+}
+
+function isVideoFile(file){
+  return /^video\//.test(file.type) || /\.(mp4|m4v|webm|mov)$/i.test(file.name);
+}
+
+function finishVideo(ui, blob, filename, w, h){
+  // A before/after slider needs two players kept in sync; show the result
+  // itself instead, with the browser's own controls.
+  const v = document.createElement('video');
+  v.src = URL.createObjectURL(blob);
+  v.controls = true; v.playsInline = true;
+  v.style.cssText = `display:block;width:100%;max-width:${Math.round(COMPARE_MAX_H * (w / h))}px;`
+                  + 'margin:14px auto 0;border-radius:10px;background:#000';
+  ui.compare.replaceWith(v);
+  ui.prog(1);
+  ui.set(`Done — ${w}×${h}, ${fmtBytes(blob.size)}`);
+  ui.acts.innerHTML = '';
+  const dl = document.createElement('button');
+  dl.className = 'btn primary sm';
+  dl.textContent = 'Download';
+  dl.onclick = () => saveFile(blob, filename, ui);
+  ui.acts.appendChild(dl);
+  const name = document.createElement('span');
+  name.className = 'dims';
+  name.style.alignSelf = 'center';
+  name.textContent = filename;
+  ui.acts.appendChild(name);
 }
 
 function finish(ui, file, blob, filename, w, h){
@@ -250,7 +287,7 @@ fileInput.onchange = () => { [...fileInput.files].forEach(addJob); fileInput.val
 ['dragleave', 'drop'].forEach(ev =>
   drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove('over'); }));
 drop.addEventListener('drop', e => {
-  const files = [...(e.dataTransfer?.files || [])].filter(f => /^image\//.test(f.type) || /\.gif$/i.test(f.name));
+  const files = [...(e.dataTransfer?.files || [])].filter(f => /^image\//.test(f.type) || /\.gif$/i.test(f.name) || isVideoFile(f));
   files.forEach(addJob);
 });
 window.addEventListener('dragover', e => e.preventDefault());

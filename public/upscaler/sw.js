@@ -3,7 +3,7 @@
    scope covers the page. The page redirects to the trailing-slash URL, which
    keeps it inside that scope. All the work is local, so the whole app shell
    is cached and it keeps running with no connection. */
-const CACHE = 'mabrig-upscaler-v3';
+const CACHE = 'mabrig-upscaler-v4';
 const SHELL = [
   '/upscaler/',
   '/upscaler/manifest.webmanifest',
@@ -14,6 +14,7 @@ const SHELL = [
   '/public/upscaler/engine.js',
   '/public/upscaler/jobs.js',
   '/public/upscaler/worker.js',
+  '/public/upscaler/mediabunny.js',
   '/public/upscaler/icon-192.png',
   '/public/upscaler/icon-512.png',
   '/public/upscaler/icon-maskable-512.png',

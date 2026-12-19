@@ -17,8 +17,8 @@
   <section class="up-hero">
     <div class="container">
       <div class="eyebrow">MABRIG Technologies / Free tool</div>
-      <h1>Old GIFs and grainy stills,<br><em>sharpened to 4K.</em></h1>
-      <p class="lead">Drop in an image or an animated GIF and get it back at up to 3840&nbsp;px wide.
+      <h1>Old GIFs, clips and grainy stills,<br><em>sharpened up to 8K.</em></h1>
+      <p class="lead">Drop in an image, an animated GIF or a short video and get it back at 720p, 1080p, 4K or 8K.
         Everything runs inside your browser on your own graphics chip &mdash; your files are never
         uploaded, there is no account, and once installed it keeps working with no connection.</p>
       <button class="btn btn-primary hide" id="installBtn">Install as an app</button>
@@ -28,10 +28,10 @@
   <section class="up-main">
     <div class="container">
       <div id="drop">
-        <h2>Drop images or GIFs here</h2>
-        <p>PNG, JPG, WebP, animated GIF &mdash; as many as you like</p>
+        <h2>Drop images, GIFs or videos here</h2>
+        <p>PNG, JPG, WebP, animated GIF, MP4, WebM, MOV &mdash; as many as you like</p>
         <button class="btn btn-primary" id="pick">Choose files</button>
-        <input type="file" id="file" multiple accept="image/png,image/jpeg,image/webp,image/gif" hidden>
+        <input type="file" id="file" multiple accept="image/png,image/jpeg,image/webp,image/gif,video/mp4,video/webm,video/quicktime,.mp4,.webm,.mov,.m4v" hidden>
         <div class="fine" id="gpuNote">Checking GPU support&hellip;</div>
       </div>
 
@@ -39,9 +39,11 @@
         <div>
           <label class="cap" for="target">Output size</label>
           <select id="target">
-            <option value="3840">4K &mdash; 3840 px wide</option>
+            <option value="7680">8K &mdash; 7680 px wide</option>
+            <option value="3840" selected>4K &mdash; 3840 px wide</option>
             <option value="2560">1440p &mdash; 2560 px wide</option>
             <option value="1920">1080p &mdash; 1920 px wide</option>
+            <option value="1280">720p &mdash; 1280 px wide</option>
             <option value="x2">2&times; original</option>
             <option value="x4">4&times; original</option>
           </select>
@@ -68,6 +70,11 @@
         <b>About GIFs.</b> A 4K animated GIF can run to hundreds of megabytes, because GIF has no
         modern compression. Frames are capped at <b>1920&nbsp;px</b> wide on GIF output to keep files
         usable. Still images have no such cap.
+        <br><b>About video.</b> Every frame is upscaled on your graphics chip and the sound is kept.
+        It takes time: in testing, 5 seconds of 360p took 38 seconds to reach 1080p on a computer with
+        no graphics chip at all; a real GPU is faster, and 4K and 8K take much longer, so short clips
+        work best. If your browser cannot encode the size you chose (8K often), the video is made at
+        the largest size it can encode, and you are told.
       </div>
 
       <div id="queue"></div>

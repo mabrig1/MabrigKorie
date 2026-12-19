@@ -244,10 +244,10 @@ router.get('/upscaler', (req, res) => {
     siteName: SITE_NAME,
     siteUrl: SITE_URL(),
     meta: {
-      title: 'Upscaler — turn GIFs and low-res images into 4K | Mabrig Korie',
-      description: 'Free in-browser upscaler. Enlarge images and animated GIFs to 4K on your own device — nothing is uploaded, no account, and it works offline once installed.',
+      title: 'Upscaler — turn GIFs, videos and low-res images into 4K or 8K | Mabrig Korie',
+      description: 'Free in-browser upscaler. Enlarge images, animated GIFs and short videos to 720p, 1080p, 4K or 8K on your own device — nothing is uploaded, no account, and it works offline once installed.',
       url: `${SITE_URL()}/upscaler/`,
-      keywords: 'image upscaler, GIF upscaler, 4K upscaling, free upscaler, browser upscaler, Lanczos, no upload'
+      keywords: 'image upscaler, GIF upscaler, video upscaler, 4K upscaling, 8K upscaling, free upscaler, browser upscaler, Lanczos, no upload'
     }
   });
 });
